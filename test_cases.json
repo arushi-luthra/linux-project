@@ -1,0 +1,27 @@
+{
+  "test_suite": [
+    {
+      "name": "Block HTTP Test",
+      "target": "127.0.0.1",
+      "ports": [79, 80, 81],
+      "protocol": "tcp",
+      "expected": {
+        "79": "closed",
+        "80": "filtered",
+        "81": "closed",
+        "82": "filtered"
+        
+      }
+    },
+    {
+      "name": "Open SSH Test",
+      "target": "127.0.0.1",
+      "ports": [22],
+      "protocol": "tcp",
+      "expected": {
+        "22": "open"
+      }
+    }
+  ]
+}
+
